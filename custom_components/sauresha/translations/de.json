@@ -1,0 +1,35 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Dieses Konto ist bereits eingerichtet."
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Prüfe E-Mail-Adresse und Passwort."
+    },
+    "step": {
+      "user": {
+        "data": {
+          "email": "E-Mail-Adresse",
+          "password": "Passwort",
+          "scan_interval": "Aktualisierungsintervall (Minuten)"
+        },
+        "description": "Dokumentation: https://github.com/volshebniks/sauresha",
+        "title": "SauresHA"
+      }
+    }
+  },
+  "options": {
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Prüfe E-Mail-Adresse und Passwort."
+    },
+    "step": {
+      "init": {
+        "data": {
+          "flats": "Wohnungen / Objekte"
+        },
+        "description": "Wähle die gewünschten Wohnungen aus. Lasse die Auswahl leer, um alle einzubeziehen.",
+        "title": "SauresHA-Optionen"
+      }
+    }
+  }
+}
